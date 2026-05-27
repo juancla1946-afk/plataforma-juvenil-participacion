@@ -33,7 +33,7 @@ h2 {
 
 button {
   background-color: #8A1538;
-  color: white;
+  color: rgb(255, 255, 255);
   border: none;
   padding: 12px 18px;
   border-radius: 6px;
@@ -70,7 +70,29 @@ footer {
   padding: 18px;
   background-color: #fff;
 }
+.formulario-candidato input,
+.formulario-candidato textarea {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
 
+#mensajeGuardado {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #8A1538;
+}
+
+.tarjeta-guardada {
+  margin-top: 12px;
+  padding: 12px;
+  border-left: 5px solid #8A1538;
+  background-color: #F9EEF3;
+  border-radius: 8px;
+}
 .tarjeta-candidato h3 {
   color: #8A1538;
   margin-top: 0;
